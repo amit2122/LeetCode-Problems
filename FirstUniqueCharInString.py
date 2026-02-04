@@ -1,13 +1,10 @@
-from TimeSpaceComplexityDecorator import complexity_analyzer
 
-@complexity_analyzer
 def first_unique_char(s):
     for i in range(len(s)):
         if s.count(s[i]) == 1:
             return i
     return -1
-
-@complexity_analyzer
+ 
 def first_unique_char_brute_force(s):
     freq = {}
     for i in s:
@@ -20,7 +17,6 @@ def first_unique_char_brute_force(s):
             return s.index(i)
     return -1
 
-@complexity_analyzer
 def first_unique_char_optimised(s):
     freq = {}
     for char in s:

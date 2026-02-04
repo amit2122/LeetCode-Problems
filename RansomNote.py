@@ -1,10 +1,8 @@
 # Given two strings ransomNote and magazine, return true if ransomNote can be constructed by using the letters from magazine and false otherwise.
 # Each letter in magazine can only be used once in ransomNote.
 
-from TimeSpaceComplexityDecorator import complexity_analyzer
 from collections import Counter
 
-@complexity_analyzer
 def can_construct_hashmap(ransomNote, magazine):
     """
     Using HashMap (Dictionary)
@@ -24,7 +22,6 @@ def can_construct_hashmap(ransomNote, magazine):
     
     return True
 
-@complexity_analyzer
 def can_construct_counter(ransomNote, magazine):
     """
     Using Counter (Optimized HashMap)
@@ -46,7 +43,6 @@ def can_construct_counter(ransomNote, magazine):
         return (True)
     return (False)
 
-@complexity_analyzer
 def can_construct_brute_force(ransomNote, magazine):
     """
     Brute Force - for each char in ransomNote, search in magazine
@@ -63,7 +59,6 @@ def can_construct_brute_force(ransomNote, magazine):
     
     return True
 
-@complexity_analyzer
 def can_construct_optimised(ransomNote, magazine):
     """
     Optimised Sorting and Two Pointers

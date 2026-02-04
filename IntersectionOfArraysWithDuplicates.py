@@ -1,7 +1,5 @@
-from TimeSpaceComplexityDecorator import complexity_analyzer
 from collections import Counter
 
-@complexity_analyzer
 def intersection_with_duplicates_counter(nums1, nums2):
     """
     Using Counter - includes duplicates
@@ -17,7 +15,6 @@ def intersection_with_duplicates_counter(nums1, nums2):
             intersection.extend([num] * min(count1[num], count2[num]))
     return intersection
 
-@complexity_analyzer
 def intersection_with_duplicates_brute_force(nums1, nums2):
     """
     Brute force with duplicates - checks each occurrence
@@ -32,7 +29,6 @@ def intersection_with_duplicates_brute_force(nums1, nums2):
             nums2_copy.remove(num)
     return intersection
 
-@complexity_analyzer
 def intersection_with_duplicates_two_pointer(nums1, nums2):
     """
     Two-pointer approach after sorting
@@ -54,7 +50,6 @@ def intersection_with_duplicates_two_pointer(nums1, nums2):
             j += 1
     return intersection
 
-@complexity_analyzer
 def intersection_with_duplicates_optimised(nums1, nums2):
     """
     Optimised using sorting and binary search

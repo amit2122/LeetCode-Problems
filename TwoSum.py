@@ -1,6 +1,4 @@
-from TimeSpaceComplexityDecorator import complexity_analyzer
 
-@complexity_analyzer
 def two_sum(array, target):
     seen = {}
     pairs = []
@@ -12,7 +10,6 @@ def two_sum(array, target):
         seen[num] = i
     return pairs
 
-@complexity_analyzer
 def two_sum_brute_force(array, target):
     pairs = []
     n = len(array)

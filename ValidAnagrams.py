@@ -1,10 +1,7 @@
-from TimeSpaceComplexityDecorator import complexity_analyzer
 
-@complexity_analyzer
 def valid_anagrams(s, t):
     return True if sorted(s) == sorted(t) else False
 
-@complexity_analyzer
 def valid_anagrams_optimised(s, t):
     if len(s) != len(t):
         return False

@@ -1,6 +1,3 @@
-from TimeSpaceComplexityDecorator import complexity_analyzer
-
-@complexity_analyzer
 def jewels_in_stones(jewels, stones):
     """
     Using HashSet (set) for O(1) lookup
@@ -14,7 +11,6 @@ def jewels_in_stones(jewels, stones):
             count += 1
     return count
 
-@complexity_analyzer
 def jewels_in_stones_brute_force(jewels, stones):
     """
     Brute force without hashmap
@@ -27,7 +23,6 @@ def jewels_in_stones_brute_force(jewels, stones):
             count += 1
     return count
 
-@complexity_analyzer
 def jewels_in_stones_count(jewels, stones):
     """
     Using Counter

@@ -1,6 +1,3 @@
-from TimeSpaceComplexityDecorator import complexity_analyzer
-
-@complexity_analyzer
 def majority_element(nums):
     count = {word: nums.count(word) for word in nums}
     for word in count:
@@ -8,7 +5,6 @@ def majority_element(nums):
             return word
     return -1
 
-@complexity_analyzer
 def majority_element_optimised(nums):
     candidate = None
     count = 0

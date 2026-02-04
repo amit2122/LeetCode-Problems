@@ -1,6 +1,4 @@
-from TimeSpaceComplexityDecorator import complexity_analyzer
 
-@complexity_analyzer
 def contains_duplicates(nums):
     seen = set()
     duplicates = []
@@ -10,7 +8,6 @@ def contains_duplicates(nums):
         seen.add(num)
     return True if duplicates else False
 
-@complexity_analyzer
 def contains_duplicates_brute_force(nums):
     n = len(nums)
     for i in range(n):
@@ -19,7 +16,6 @@ def contains_duplicates_brute_force(nums):
                 return True
     return False
 
-@complexity_analyzer
 def contains_duplicates_optimised(nums):
     seen = set()
     for num in nums:

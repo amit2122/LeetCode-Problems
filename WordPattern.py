@@ -1,7 +1,5 @@
-from TimeSpaceComplexityDecorator import complexity_analyzer
 from collections import defaultdict
 
-@complexity_analyzer
 def word_pattern(pattern, s):
     Char_to_Word = {}
     Word_to_Char = {}
